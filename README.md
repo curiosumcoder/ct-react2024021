@@ -1,3 +1,5 @@
+> ⚠️ Está obsoleto y sin mantenimiento; no se actualizarán sus dependencias.
+
 # React
 Material relacionado con el curso de React impartido para UCenfotec en Febrero 2024. Grupo 1.
 
